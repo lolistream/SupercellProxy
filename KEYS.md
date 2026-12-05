@@ -5,6 +5,7 @@
 ## [Brawl Stars](https://decrypt.day/app/id1229016807)
 | Game version | Key version | Key                                                                |
 | ------------ | ----------- | ------------------------------------------------------------------ |
+| 70.888       | 60          | `1F7F356BA92043BBB8531028EFDCC2D52411677FEAEAC77C8728FE9E0AAECB2B` |
 | 70.877       | 60          | `1F7F356BA92043BBB8531028EFDCC2D52411677FEAEAC77C8728FE9E0AAECB2B` |
 | 70.757       | 60          | `1F7F356BA92043BBB8531028EFDCC2D52411677FEAEAC77C8728FE9E0AAECB2B` |
 | 70.648       | 60          | `1F7F356BA92043BBB8531028EFDCC2D52411677FEAEAC77C8728FE9E0AAECB2B` |
