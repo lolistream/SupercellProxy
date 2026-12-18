@@ -29,6 +29,7 @@
 ## [Hay Day](https://decrypt.day/app/id506627515)
 | Game version | Key version | Key                                                                |
 | ------------ | ----------- | ------------------------------------------------------------------ |
+| 1.74.99      | 45          | `25ACCCFEA3B7E8F3C79FEEDFBE1331D5257F3162CA70BB345DBB2EEBE6206D06` |
 | 1.73.89      | 44          | `0CC1ADB0E826774E1CE2A24A85943F1CF9307B49171EA9EF6E53DF7D861A127D` |
 | 1.73.81      | 44          | `0CC1ADB0E826774E1CE2A24A85943F1CF9307B49171EA9EF6E53DF7D861A127D` |
 | 1.72.86      | 43          | `0F4A7FEB2B680C32967CBC1F505D7E9C1A1293F609324FB594BB34EA81E51B2D` |
@@ -44,6 +45,7 @@
 ## [Clash of Clans](https://decrypt.day/app/id529479190)
 | Game version | Key version | Key                                                                |
 | ------------ | ----------- | ------------------------------------------------------------------ |
+| 19.32.18     | 153         | `1CACB24B16C5C0C200A0956C3CAFBD90FDBCA8783733326D5FE2E2D87E876E7C` |
 | 19.32.10     | 153         | `1CACB24B16C5C0C200A0956C3CAFBD90FDBCA8783733326D5FE2E2D87E876E7C` |
 | 19.32.4      | 153         | `1CACB24B16C5C0C200A0956C3CAFBD90FDBCA8783733326D5FE2E2D87E876E7C` |
 | 18.647.5     | 152         | `ED6CFCC7691626150415D045D462F66E15D7FA8AC298568EEB3E16989585E15B` |
